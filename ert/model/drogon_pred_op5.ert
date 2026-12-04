@@ -201,12 +201,6 @@ INCLUDE  ../input/config/sim2seis_pred.ert  -- sim2seis for prediction/feasabili
 
 
 ----------------------------------------------------
--- Run eCalc
-----------------------------------------------------
-INCLUDE  ../input/config/run_ecalc.ert  -- ecalc setup
-
-
-----------------------------------------------------
 -- ERT plotting
 -----------------------------------------------------
 INCLUDE  ../input/config/ert_summary_plotting_pred.ert  -- summary vectors
