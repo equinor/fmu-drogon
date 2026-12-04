@@ -145,12 +145,6 @@ FORWARD_MODEL GRID3D_HC_THICKNESS(<ECLROOT>=eclipse/model/ECLIPSE_MERGED, <CONFI
 
 
 ----------------------------------------------------
--- eCalc
-----------------------------------------------------
-INCLUDE  ../input/config/run_ecalc.ert  -- ecalc setup
-
-
-----------------------------------------------------
 -- ERT plotting
 -----------------------------------------------------
 INCLUDE  ../input/config/ert_summary_plotting_pred.ert  -- summary vectors

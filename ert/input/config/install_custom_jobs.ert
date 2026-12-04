@@ -15,10 +15,6 @@ INSTALL_JOB  SYMLINK_HIST_RESULT_FILES     ../../bin/jobs/FM_SYMLINK_HIST_RESULT
 -- Merge parameters.txt from other ensemble
 INSTALL_JOB  FM_MERGE_PARAMETERS           ../../bin/jobs/FM_MERGE_PARAMETERS
 
--- eCalc
-INSTALL_JOB ECALC	                   ../../bin/jobs/FM_ECALC
-
-
 -------------------------------------------------------
 -- workflows
 -------------------------------------------------------
