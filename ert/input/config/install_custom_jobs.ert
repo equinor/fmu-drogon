@@ -42,14 +42,6 @@ LOAD_WORKFLOW	    ../../bin/workflows/run_fmuconfig_rate
 
 
 -----------------------------------------
----- Workflow that reads the OBS_CONFIG file and creates a yaml file
--- the output yaml file can be used with webviz
--- The OBS_CONFIG file name must be defined with the user variable <OBS_FILE>
--- doc: https://equinor.github.io/subscript/scripts/fmuobs.html
-LOAD_WORKFLOW  ../../bin/workflows/wf_fmuobs
-
-
------------------------------------------
 ---- Worklow for creating case metadata
 LOAD_WORKFLOW   ../../bin/workflows/xhook_create_case_metadata
 LOAD_WORKFLOW   ../../bin/workflows/xhook_create_case_metadata_no_sumo
