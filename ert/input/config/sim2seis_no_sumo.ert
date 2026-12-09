@@ -12,7 +12,6 @@ HOOK_WORKFLOW  copy_seisobs_no_sumo  PRE_EXPERIMENT
 
 FORWARD_MODEL MAKE_DIRECTORY(<DIRECTORY> = <RUNPATH>/share/observations)
 FORWARD_MODEL MAKE_SYMLINK(<TARGET>=<RUNPATH>/../../share/observations/maps,   <LINKNAME>=<RUNPATH>/share/observations/maps)
-FORWARD_MODEL MAKE_SYMLINK(<TARGET>=<RUNPATH>/../../share/observations/tables, <LINKNAME>=<RUNPATH>/share/observations/tables)
 
 
 -------------------------------------------------------------------------
