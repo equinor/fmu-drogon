@@ -186,9 +186,9 @@
       "target_system": "rms",
       "mapping_type": "stratigraphy",
       "relation_type": "primary",
-      "source_id": "TopVolantis_BaseVolantis",
+      "source_id": "Volantis",
       "source_uuid": null,
-      "target_id": "TopVolantis_BaseVolantis",
+      "target_id": "Volantis",
       "target_uuid": null
     },
     {
@@ -196,7 +196,7 @@
       "target_system": "smda",
       "mapping_type": "stratigraphy",
       "relation_type": "primary",
-      "source_id": "TopVolantis_BaseVolantis",
+      "source_id": "Volantis",
       "source_uuid": null,
       "target_id": "VOLANTIS GP.",
       "target_uuid": "08d5f9e0-56bc-4956-b0f3-68f2a3047ef9"
@@ -262,5 +262,416 @@
       "target_uuid": null
     }
   ],
-  "wellbore": []
+  "wellbore": [
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-1",
+      "source_uuid": null,
+      "target_id": "55_33-1",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-1",
+      "source_uuid": null,
+      "target_id": "NO 55/33-1",
+      "target_uuid": "f70f82b6-9941-51ef-88d6-6a84655114ad"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-2",
+      "source_uuid": null,
+      "target_id": "55_33-2",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-2",
+      "source_uuid": null,
+      "target_id": "NO 55/33-2",
+      "target_uuid": "fbb96509-79c9-5e1c-ad3c-af0133daa54f"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-3",
+      "source_uuid": null,
+      "target_id": "55_33-3",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-3",
+      "source_uuid": null,
+      "target_id": "NO 55/33-3",
+      "target_uuid": "7c49dcea-f1f2-50b4-85d1-d25545fabfba"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-1",
+      "source_uuid": null,
+      "target_id": "55_33-A-1",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-1",
+      "source_uuid": null,
+      "target_id": "A1",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-1",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-1",
+      "target_uuid": "7fa1d749-d40c-53a3-bea2-4188be5fecaf"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-2",
+      "source_uuid": null,
+      "target_id": "55_33-A-2",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-2",
+      "source_uuid": null,
+      "target_id": "A2",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-2",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-2",
+      "target_uuid": "3d9fd94f-77ca-5e3a-a774-d8bc9f7ea465"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-3",
+      "source_uuid": null,
+      "target_id": "55_33-A-3",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-3",
+      "source_uuid": null,
+      "target_id": "A3",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-3",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-3",
+      "target_uuid": "00018340-914e-5a21-bfe6-d71d9569c4d9"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-4",
+      "source_uuid": null,
+      "target_id": "55_33-A-4",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-4",
+      "source_uuid": null,
+      "target_id": "A4",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-4",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-4",
+      "target_uuid": "5ffab1b7-ea0f-5b57-bf84-d9ea0d1a95d7"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-5",
+      "source_uuid": null,
+      "target_id": "55_33-A-5",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-5",
+      "source_uuid": null,
+      "target_id": "A5",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-5",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-5",
+      "target_uuid": "6039dec8-3945-5a9d-82e1-006c26614eb9"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-6",
+      "source_uuid": null,
+      "target_id": "55_33-A-6",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-6",
+      "source_uuid": null,
+      "target_id": "A6",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "55_33-A-6",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-6",
+      "target_uuid": "73bdcd25-d4f7-53d4-92ff-494c90e03ce7"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "MLW_OP5_Y1",
+      "source_uuid": null,
+      "target_id": "MLW_OP5_Y1",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "MLW_OP5_Y1",
+      "source_uuid": null,
+      "target_id": "OP5",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-2",
+      "source_uuid": null,
+      "target_id": "RFT_55_33-A-2",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-2",
+      "source_uuid": null,
+      "target_id": "R_A2",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-2",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-2",
+      "target_uuid": "3d9fd94f-77ca-5e3a-a774-d8bc9f7ea465"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-3",
+      "source_uuid": null,
+      "target_id": "RFT_55_33-A-3",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-3",
+      "source_uuid": null,
+      "target_id": "R_A3",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-3",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-3",
+      "target_uuid": "00018340-914e-5a21-bfe6-d71d9569c4d9"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-4",
+      "source_uuid": null,
+      "target_id": "RFT_55_33-A-4",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-4",
+      "source_uuid": null,
+      "target_id": "R_A4",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-4",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-4",
+      "target_uuid": "5ffab1b7-ea0f-5b57-bf84-d9ea0d1a95d7"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-5",
+      "source_uuid": null,
+      "target_id": "RFT_55_33-A-5",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-5",
+      "source_uuid": null,
+      "target_id": "R_A5",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-5",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-5",
+      "target_uuid": "6039dec8-3945-5a9d-82e1-006c26614eb9"
+    },
+    {
+      "source_system": "rms",
+      "target_system": "rms",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-6",
+      "source_uuid": null,
+      "target_id": "RFT_55_33-A-6",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "simulator",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-6",
+      "source_uuid": null,
+      "target_id": "R_A6",
+      "target_uuid": null
+    },
+    {
+      "source_system": "rms",
+      "target_system": "smda",
+      "mapping_type": "wellbore",
+      "relation_type": "primary",
+      "source_id": "RFT_55_33-A-6",
+      "source_uuid": null,
+      "target_id": "NO 55/33-A-6",
+      "target_uuid": "73bdcd25-d4f7-53d4-92ff-494c90e03ce7"
+    }
+  ]
 }
