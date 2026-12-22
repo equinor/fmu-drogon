@@ -1,9 +1,9 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "version": "1.0.0",
   "created_at": "2026-08-04T07:18:03.378834Z",
   "created_by": "rnyb",
-  "last_modified_at": "2026-08-05T06:58:24.635602Z",
+  "last_modified_at": "2026-12-22T14:25:49.448381Z",
   "last_modified_by": "rnyb",
   "masterdata": {
     "smda": {
@@ -35,6 +35,7 @@
       }
     }
   },
+  "associated_fields": [],
   "model": {
     "description": [
       "Drogon dev project"
@@ -50,7 +51,7 @@
   },
   "cache_max_revisions": 5,
   "rms": {
-    "path": "/project/fmu/tutorial/drogon/resmod/ff/dev/rms/model/drogon.rms15.0.1.0",
+    "path": "rms/model/drogon.rms15.0.1.0",
     "version": "15.0.1.0",
     "coordinate_system": null,
     "zones": [
@@ -72,7 +73,7 @@
         ]
       },
       {
-        "name": "TopVolantis_BaseVolantis",
+        "name": "Volantis",
         "top_horizon_name": "TopVolantis",
         "base_horizon_name": "BaseVolantis",
         "stratigraphic_column_name": [
@@ -135,7 +136,152 @@
         "type": "interpreted"
       }
     ],
-    "wells": null
+    "wells": [
+      {
+        "name": "55_33-1",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-2",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-3",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-A-1",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-A-2",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-A-3",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-A-4",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-A-5",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "55_33-A-6",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "OP5_Y1",
+        "planned": true,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "OP5_Y2",
+        "planned": true,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "OP6",
+        "planned": true,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "MLW_OP5_Y1",
+        "planned": true,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "RFT_55_33-A-2",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "RFT_55_33-A-3",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "RFT_55_33-A-4",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "RFT_55_33-A-5",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      },
+      {
+        "name": "RFT_55_33-A-6",
+        "planned": false,
+        "unique_well_identifier": null,
+        "easting": null,
+        "northing": null,
+        "rkb": null
+      }
+    ]
   },
   "validation": {
     "masterdata_smda": {
